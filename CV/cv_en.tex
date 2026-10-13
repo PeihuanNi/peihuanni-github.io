@@ -28,9 +28,9 @@
 AI infrastructure and distributed systems for large-model training and inference; efficient inference architectures for large language models and vision-language-action models; hardware accelerators and embodied artificial intelligence.
 \end{rSection}
 
-\begin{rSection}{Ph.D. Applications}
-Seeking Ph.D. opportunities in China and abroad for 2027 entry, with research interests in ML systems for training and inference acceleration, AI infrastructure, and computer architecture.
-\end{rSection}
+% \begin{rSection}{Ph.D. Applications}
+% Seeking Ph.D. opportunities in China and abroad for 2027 entry, with research interests in ML systems for training and inference acceleration, AI infrastructure, and computer architecture.
+% \end{rSection}
 
 \begin{rSection}{Education}
 \textbf{University of Chinese Academy of Sciences} \hfill Sep. 2024 -- Jun. 2027 (expected)\\
@@ -60,7 +60,7 @@ In \textbf{DATE 2026}. (CCF-B)
 \begin{publicationentry}
 \textbf{Peihuan Ni}, Zeyu Zhu, Weifan Guan, Gang Li, Zitao Mo, Tielong Liu, Junwen Si, Qinghao Hu, Peisong Wang and Jian Cheng.
 \textbf{ACE-VLA: Action-Centric Evaluation for Token Pruning in Vision-Language-Action Models.}
-In \textbf{CoRL 2026}. (BAAI Class A)
+In \textbf{CoRL 2026}. (Top Conference on Robot Learning)
 \begin{itemize}
 \item Identified that existing VLA pruning methods largely adopt text--vision attention metrics from VLMs, underusing task-phase and motion semantics encoded in action outputs.
 \item Proposed an action-centric gradient-based importance metric and a motion-trajectory-based dynamic token pool to reduce importance evaluation overhead.
@@ -97,10 +97,9 @@ Submitted to \textbf{ATC 2026}. (CCF-A)
 
 \begin{rSection}{Internship Experience}
 \textbf{Huawei, ICT BG} \hfill Jul. 2026 -- Jul. 2027\\
-\textit{LLM Inference System Acceleration on the Ascend 950 NPU}
+\textit{Hardware--Software Co-Design for Low-Bit FlashAttention Inference on Ascend NPUs}
 \begin{itemize}
-\item Analyze and optimize LLM inference on the Ascend 950 NPU, focusing on operator scheduling, on-chip dataflow, and compute resource utilization.
-\item Investigate bottlenecks across Cube and Vector units and the memory hierarchy, and explore system-level optimizations for MoE and long-context inference.
+\item Optimize low-bit FlashAttention inference on Ascend NPUs through hardware--software co-design under asymmetric scaling of matrix and non-matrix compute throughput.
 \end{itemize}
 \end{rSection}
 
@@ -117,10 +116,12 @@ Submitted to \textbf{ATC 2026}. (CCF-A)
 \item Completed end-to-end FPGA deployment, including DMA memory-access debugging, HBM bandwidth optimization, VHK158 board data-path debugging, timing closure, and PetaLinux system builds.
 \end{itemize}
 \vspace{3pt}
-\textbf{LLM Analysis and Inference Optimization on the Ascend A5 NPU} \hfill \textbf{Project Lead}
+\textbf{Low-Bit FlashAttention Inference Optimization on the Ascend A5 NPU (Huawei Internship)} \hfill \textbf{Project Lead}
 \begin{itemize}
-\item Analyzed bottlenecks caused by asymmetric throughput between matrix and vector compute units in the Ascend architecture, identifying nonlinear operator overhead, data movement, and idle compute resources in MoE inference.
-\item Explored fine-grained pipelining and overlapping of matrix multiplication and nonlinear computation to balance Cube and Vector workloads and improve overall hardware utilization.
+\item Optimized low-bit FlashAttention through hardware--software co-design under asymmetric scaling of matrix and non-matrix compute throughput.
+\item Applied Direct-P to replace exp evaluation and quantization with low-cost linear operations, substantially reducing Vector-side computation.
+\item Reworked the $O/l$ update algorithm to complete the update with a single MMAD instruction, reducing Vector computation and data movement.
+\item Used transposed accumulation to reduce Nz--ND layout-conversion overhead and shorten the critical path.
 \end{itemize}
 \end{rSection}
 
@@ -131,6 +132,6 @@ Second Prize, China Undergraduate Mathematical Contest in Modeling (2022)\\
 Third Prize, Chinese Mathematics Competitions for College Students (2023)
 \end{rSection}
 \begin{rSection}{Academic Service}
-Reviewer for WACV, EMNLP, CoRL and HPCA.
+Reviewer for WACV, EMNLP, CoRL.
 \end{rSection}
 \end{document}

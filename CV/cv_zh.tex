@@ -69,9 +69,9 @@
 面向大模型训练与推理的人工智能基础设施和分布式系统；大语言模型与视觉--语言--动作模型的高效推理架构；硬件加速器与具身人工智能。
 \end{rSection}
 
-\begin{rSection}{博士申请意向}
-正在寻找2027年入学的国内外博士机会，研究方向包括机器学习系统（训练与推理加速）、人工智能基础设施和计算机体系结构。
-\end{rSection}
+% \begin{rSection}{博士申请意向}
+% 正在寻找2027年入学的国内外博士机会，研究方向包括机器学习系统（训练与推理加速）、人工智能基础设施和计算机体系结构。
+% \end{rSection}
 
 %----------------------------------------------------------------------------------------
 % EDUCATION
@@ -209,13 +209,12 @@ Submitted to \textbf{ATC 2026}.
 
 \textbf{华为，ICT BG}
 \hfill
-\textbf{Ascend 950 NPU大模型推理系统加速}
+\textbf{Ascend NPU低比特FlashAttention软硬协同推理优化}
 \hfill
 \textbf{2026年7月 -- 2027年7月}
 
 \begin{itemize}
-    \item 面向Ascend 950 NPU开展大模型推理系统分析与性能优化，重点研究算子调度、片上数据流和计算资源利用率。
-    \item 分析大模型推理过程中Cube、Vector及存储层次之间的性能瓶颈，并探索适用于MoE和长序列推理的系统级优化方法。
+    \item 面向矩阵与非矩阵算力不对称扩张，针对低比特FlashAttention开展Ascend NPU上的软硬协同推理优化。
 \end{itemize}
 
 \end{rSection}
@@ -243,13 +242,15 @@ Submitted to \textbf{ATC 2026}.
 
 \vspace{3pt}
 
-\textbf{基于Ascend A5 NPU的大模型分析与推理优化}
+\textbf{Ascend A5 NPU低比特FlashAttention推理优化（华为实习项目）}
 \hfill
 \textbf{项目负责人}
 
 \begin{itemize}
-    \item 分析Ascend架构中矩阵计算单元与向量计算单元算力不对称导致的性能瓶颈，定位MoE推理中的非线性算子、数据搬运和计算资源空闲问题。
-    \item 探索矩阵乘法与非线性计算的细粒度流水和重叠执行方案，以改善Cube与Vector之间的负载均衡并提升整体硬件利用率。
+    \item 面向矩阵与非矩阵算力不对称扩张，开展Ascend A5 NPU上的低比特FlashAttention软硬协同推理优化。
+    \item 通过Direct-P使用低成本线性运算替代exp计算与量化，大幅减少Vector侧计算。
+    \item 重构$O/l$更新算法，利用单条MMAD指令完成$O/l$更新，减少Vector计算与中间数据搬运。
+    \item 采用转置累加降低Nz--ND数据排布转换开销，缩短关键路径。
 \end{itemize}
 
 \end{rSection}
@@ -282,7 +283,7 @@ Submitted to \textbf{ATC 2026}.
 
 \begin{rSection}{社会服务}
 
-WACV、EMNLP、CoRL、HPCA审稿人
+WACV、EMNLP、CoRL审稿人
 
 \end{rSection}
 

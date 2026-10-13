@@ -1,0 +1,70 @@
+% !TeX program = xelatex
+\documentclass{resume}
+\usepackage[left=0.42in,top=0.30in,right=0.42in,bottom=0.30in]{geometry}
+\usepackage{ctex}
+\setmainfont{LinLibertine_R.otf}[BoldFont=LinLibertine_RB.otf,ItalicFont=LinLibertine_RI.otf,BoldItalicFont=LinLibertine_RBI.otf]
+\setCJKmainfont{Songti SC}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\hypersetup{colorlinks=false,pdfborder={0 0 0}}
+\setlist[itemize]{leftmargin=1.35em,itemsep=0.5pt,topsep=1pt,parsep=0pt,partopsep=0pt}
+\newenvironment{publicationentry}{\begin{list}{}{\setlength{\leftmargin}{1.1em}\setlength{\topsep}{1pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}\item[]}{\end{list}}
+\renewcommand{\sectionskip}{\vspace{2pt}}
+\renewcommand{\sectionlineskip}{\vspace{2pt}}
+\name{倪培洹}
+\address{中国科学院自动化研究所，北京}
+\address{+86 158 0375 7631 \quad \href{mailto:nipeihuan24@mails.ucas.ac.cn}{nipeihuan24@mails.ucas.ac.cn} \quad \href{https://peihuanni.github.io}{peihuanni.github.io}}
+\begin{document}
+\fontsize{9}{9.8}\selectfont
+\begin{rSection}{研究方向}
+大模型训练与推理系统、人工智能基础设施、机器学习系统、硬件加速器与具身智能。
+\end{rSection}
+\begin{rSection}{教育经历}
+\textbf{中国科学院大学，人工智能硕士研究生}（中国科学院自动化研究所 CLab）\hfill 2024.09--2027.06（预计）\\
+导师：程健、李钢；GPA：3.81
+
+\textbf{吉林大学，微电子科学与工程学士} \hfill 2020.09--2024.06\\
+导师：阎凯歌；CET-4：603，CET-6：553
+\end{rSection}
+\begin{rSection}{科研经历}
+\textbf{一作论文}
+\begin{publicationentry}
+\textbf{Peihuan Ni}, et al. \textbf{APEX: Integer-only Non-linear Function Approximation for Efficient Cross-Modal Inference.} In \textbf{DATE 2026}. \textbf{(CCF-B)}\\
+提出统一的纯整数非线性近似架构与比特级剪枝，在语言、视觉和多模态模型上实现精度保持，并降低硬件面积与功耗。
+\end{publicationentry}
+\begin{publicationentry}
+\textbf{Peihuan Ni}, et al. \textbf{ACE-VLA: Action-Centric Evaluation for Token Pruning in Vision-Language-Action Models.} In \textbf{CoRL 2026}. \textbf{(机器人学习顶会)}\\
+提出以动作输出和运动轨迹为中心的VLA动态Token剪枝方法，在真实机器人实验中提升任务成功率与推理速度。
+\end{publicationentry}
+\textbf{合作论文}
+\begin{publicationentry}
+Zeyu Zhu, et al. \textbf{KL-MoE: A Hierarchical MoE Pruning Framework Exploiting KL Divergence.} In \textbf{DAC 2026}. (CCF-A)\\
+Tielong Liu, et al. \textbf{FLUTE: A LUT-Based Floating-Point Engine for Efficient LLM Acceleration.} In \textbf{MICRO 2026}. (CCF-A)\\
+Junwen Si, et al. \textbf{DOMI: A Dataflow Optimization Framework for Efficient Mamba Inference on FPGAs.} Submitted to \textbf{TCAD}. (CCF-A)\\
+Zeyu Zhu, et al. \textbf{DALI: A Workload-Aware Offloading Framework for Efficient MoE Inference on Local PCs.} Submitted to \textbf{ATC 2026}. (CCF-A)
+\end{publicationentry}
+\end{rSection}
+\begin{rSection}{实习经历}
+\textbf{华为 ICT BG}，Ascend NPU 低比特 FlashAttention 软硬协同推理优化 \hfill 2026.07--2027.07\\
+面向矩阵与非矩阵算力不对称扩张，开展低比特 FlashAttention 的软硬协同推理优化。
+\end{rSection}
+\begin{rSection}{项目经历}
+\textbf{VLA模型量化压缩与FPGA端侧部署} \hfill \textbf{项目负责人}
+\begin{itemize}
+\item 设计W4A8量化与纯整数非线性近似方案，实现近乎无损的端侧推理；相关成果发表于DATE 2026。
+\item 设计混合精度矩阵乘法、KV重排序与BRAM-Crossbar映射模块，完成算子融合、片上数据复用和访存优化。
+\item 参与VLIW编译器与指令控制模块设计，将单次推理指令数降低32倍以上；完成GPU Bit-Accurate仿真、Vivado验证及FPGA整网部署。
+\end{itemize}
+\textbf{Ascend A5 NPU 低比特 FlashAttention 推理优化（华为实习项目）} \hfill \textbf{项目负责人}
+\begin{itemize}
+\item 面向矩阵与非矩阵算力不对称扩张，开展低比特 FlashAttention 软硬协同推理优化。
+\item 通过 Direct-P 使用低成本线性运算替代 exp 计算与量化，大幅减少 Vector 侧计算。
+\item 重构 $O/l$ 更新算法，利用单条 MMAD 指令完成更新，减少 Vector 计算与中间数据搬运。
+\item 采用转置累加降低 NZ--ND 数据排布转换开销，缩短关键路径。
+\end{itemize}
+\end{rSection}
+\begin{rSection}{荣誉与服务}
+中国科学院大学三好学生（2025）；英特尔杯全国大学生电子设计竞赛邀请赛三等奖（2022）；全国大学生数学建模竞赛二等奖（2022）；中国大学生数学竞赛三等奖（2023）。\\
+WACV、EMNLP、CoRL审稿人。
+\end{rSection}
+\end{document}

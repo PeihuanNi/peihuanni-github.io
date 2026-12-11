@@ -61,7 +61,7 @@ a:hover {
 body {
   font-family: 'Libertinus Serif', 'Noto Serif CJK SC', 'Source Han Serif SC', 'Songti SC', 'STSong', serif;
   font-weight: 400;
-  font-size: 18px;
+  font-size: 16px;
   line-height: 1.5;
 }
 
@@ -84,12 +84,12 @@ h2 {
   line-height: 1.25;
   font-weight: 700;
   font-family: 'Libertinus Serif', 'Noto Serif CJK SC', 'Source Han Serif SC', 'Songti SC', 'STSong', serif;
-  font-size: 24px;
+  font-size: 22px;
 }
 
 .papertitle {
   font-family: 'Libertinus Serif', 'Noto Serif CJK SC', 'Source Han Serif SC', 'Songti SC', 'STSong', serif;
-  font-size: 18px;
+  font-size: 16px;
   font-weight: 700;
 }
 
@@ -112,13 +112,13 @@ td em {
   margin: 0;
   text-align: center;
   font-family: 'Libertinus Serif', 'Noto Serif CJK SC', 'Source Han Serif SC', 'Songti SC', 'STSong', serif;
-  font-size: 36px;
+  font-size: 32px;
 }
 
 .name-zh {
   display: block;
   margin-top: 6px;
-  font-size: 24px;
+  font-size: 22px;
   line-height: 1.4;
 }
 

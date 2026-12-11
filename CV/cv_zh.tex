@@ -11,7 +11,7 @@
 %----------------------------------------------------------------------------------------
 
 \usepackage[left=0.4in,top=0.3in,right=0.4in,bottom=0.3in]{geometry}
-\usepackage{ctex}
+\usepackage[fontset=none]{ctex}
 \setmainfont{LinLibertine_R.otf}[
     BoldFont=LinLibertine_RB.otf,
     ItalicFont=LinLibertine_RI.otf,
@@ -63,6 +63,7 @@
 {peihuanni.github.io}
 }
 
+\setlength{\emergencystretch}{1em}
 \begin{document}
 
 \begin{rSection}{研究方向}
@@ -122,6 +123,19 @@ GPA：3.81
 \begin{rSection}{科研经历}
 
 \textbf{第一作者论文}
+
+\begin{publicationentry}
+\textbf{Peihuan Ni}, Zeyu Zhu, Yuming Wan, Zitao Mo, Gang Li, Pengcheng Xie, Fei Yi, Jian Cheng.
+\textbf{HaloAttention: Heterogeneity-Aware Low-Bit FlashAttention Optimization on Ascend NPUs.}
+Submitted to \textbf{ISCA 2027}, Under-review.
+\textbf{(CCF-A，计算机体系结构顶级会议)}
+
+\begin{itemize}
+    \item 矩阵算力和非矩阵算力在低比特计算下差异明显，导致非矩阵计算成为瓶颈。
+    \item FlashAttention的矩阵和非矩阵计算耦合的特性与异构的NPU结构发生了根本的冲突。
+    \item 我们使用融合的线性映射，Cube常驻的累加和精细的流水线排布，在单Kernel下相比于SOTA实现了$1.152\times$的加速，在长序列和大批次的端到端推理中相比于SOTA实现了$1.10\times$的加速。
+\end{itemize}
+\end{publicationentry}
 
 \begin{publicationentry}
 \textbf{Peihuan Ni}, Zitao Mo, Tielong Liu, Hongli Wen, Zeyu Zhu,
@@ -189,16 +203,15 @@ Submitted to \textbf{TCAD}.
 \textbf{(CCF-A，计算机体系结构顶级期刊)}
 \end{publicationentry}
 
-\begin{publicationentry}
-Zeyu Zhu, Gang Li, Peisong Wang, \textbf{Peihuan Ni},
-Tielong Liu, Minnan Pei, Junwen Si, Zhuoran Song,
-Xiaoyao Liang and Jian Cheng.
-\textbf{DALI: A Workload-Aware Offloading Framework for Efficient MoE
-Inference on Local PCs.}
-Submitted to \textbf{ATC 2026}.
-\textbf{(CCF-A，并行与分布计算顶级会议)}
-\end{publicationentry}
+\end{rSection}
 
+\begin{rSection}{开源贡献}
+\textbf{quant\_flash\_attn：Ascend 950PR/DT NPU上的MXFP4 FlashAttention}\\
+已开源至华为CANN官方\textbf{ops-transformer}算子库（\emph{experimental/attention}）。\href{https://gitcode.com/cann/ops-transformer/tree/master/experimental/attention/quant_flash_attn_direct_p_softmax}{\textbf{[代码]}}
+\begin{itemize}
+    \item 针对Vector与Fixpipe瓶颈，采用注意力权重直接编码（Direct-P），跳过显式的指数计算与量化步骤。
+    \item 解耦Cube与Vector计算以减少异构单元间的数据传输，并优化流水线排布以减少bubble，提高NPU算力利用率。
+\end{itemize}
 \end{rSection}
 
 %----------------------------------------------------------------------------------------

@@ -19,11 +19,12 @@
 \address{Institute of Automation, Chinese Academy of Sciences}
 \address{95 Zhongguancun East Road, Haidian District, Beijing, China}
 \address{+86 158 0375 7631 \\ \href{mailto:nipeihuan24@mails.ucas.ac.cn}{nipeihuan24@mails.ucas.ac.cn} \\ \href{https://peihuanni.github.io}{peihuanni.github.io}}
-\setlength{\parskip}{4pt}
-\renewcommand{\sectionskip}{\vspace{8pt}}
+\setlength{\parskip}{3pt}
+\renewcommand{\sectionskip}{\vspace{6pt}}
 \renewcommand{\sectionlineskip}{\vspace{5pt}}
+\setlength{\emergencystretch}{1em}
 \begin{document}
-\fontsize{10}{12}\selectfont
+\fontsize{10}{11}\selectfont
 \begin{rSection}{Research Interests}
 AI infrastructure and distributed systems for large-model training and inference; efficient inference architectures for large language models and vision-language-action models; hardware accelerators and embodied artificial intelligence.
 \end{rSection}
@@ -47,6 +48,16 @@ College English Test: CET-4: 603; CET-6: 553
 \begin{rSection}{Research Experience}
 \textbf{First-Author Publications}
 \begin{publicationentry}
+\textbf{Peihuan Ni*}, Zeyu Zhu*, Yuming Wan*, Zitao Mo, Gang Li, Pengcheng Xie, Fei Yi and Jian Cheng.
+\textbf{HaloAttention: Heterogeneity-Aware Low-Bit FlashAttention Optimization on Ascend NPUs.}
+Submitted to \textbf{ISCA 2027}, Under-review. (CCF-A)
+\begin{itemize}
+\item Identified that under low-bit computation, the significant disparity between matrix and non-matrix compute throughput causes non-matrix operations to become the primary bottleneck.
+\item Revealed the fundamental conflict between the coupled matrix and non-matrix computations in FlashAttention and the heterogeneous architecture of Ascend NPUs.
+\item Employed fused linear mapping, Cube-resident accumulation, and fine-grained pipeline scheduling, achieving a 1.152$\times$ single-kernel speedup and a 1.10$\times$ end-to-end inference speedup in long-sequence and large-batch settings over SOTA baselines.
+\end{itemize}
+\end{publicationentry}
+\begin{publicationentry}
 \textbf{Peihuan Ni}, Zitao Mo, Tielong Liu, Hongli Wen, Zeyu Zhu, Minnan Pei, Junwen Si, Weifan Guan, Peisong Wang, Qinghao Hu, Gang Li and Jian Cheng.
 \textbf{APEX: Integer-only Non-linear Function Approximation for Efficient Cross-Modal Inference.}
 In \textbf{DATE 2026}. (CCF-B)
@@ -58,7 +69,7 @@ In \textbf{DATE 2026}. (CCF-B)
 \end{itemize}
 \end{publicationentry}
 \begin{publicationentry}
-\textbf{Peihuan Ni}, Zeyu Zhu, Weifan Guan, Gang Li, Zitao Mo, Tielong Liu, Junwen Si, Qinghao Hu, Peisong Wang and Jian Cheng.
+\textbf{Peihuan Ni*}, Zeyu Zhu*, Weifan Guan, Gang Li, Zitao Mo, Tielong Liu, Junwen Si, Qinghao Hu, Peisong Wang and Jian Cheng.
 \textbf{ACE-VLA: Action-Centric Evaluation for Token Pruning in Vision-Language-Action Models.}
 In \textbf{CoRL 2026}. (Top Conference on Robot Learning)
 \begin{itemize}
@@ -70,7 +81,7 @@ In \textbf{CoRL 2026}. (Top Conference on Robot Learning)
 \end{itemize}
 \end{publicationentry}
 
-% \newpage
+\newpage
 
 \textbf{Co-Authored Publications}
 \begin{publicationentry}
@@ -88,11 +99,15 @@ Junwen Si, Gang Li, Tielong Liu, \textbf{Peihuan Ni}, Minnan Pei, Zeyu Zhu, Zita
 \textbf{DOMI: A Dataflow Optimization Framework for Efficient Mamba Inference on FPGAs.}
 Submitted to \textbf{TCAD}. (CCF-A)
 \end{publicationentry}
-\begin{publicationentry}
-Zeyu Zhu, Gang Li, Peisong Wang, \textbf{Peihuan Ni}, Tielong Liu, Minnan Pei, Junwen Si, Zhuoran Song, Xiaoyao Liang and Jian Cheng.
-\textbf{DALI: A Workload-Aware Offloading Framework for Efficient MoE Inference on Local PCs.}
-Submitted to \textbf{ATC 2026}. (CCF-A)
-\end{publicationentry}
+\end{rSection}
+
+\begin{rSection}{Open-source Contributions}
+\textbf{quant\_flash\_attn: MXFP4 FlashAttention on Ascend 950PR/DT NPUs}\\
+Contributed to Huawei CANN's official \textbf{ops-transformer} operator library (\emph{experimental/attention}). \href{https://gitcode.com/cann/ops-transformer/tree/master/experimental/attention/quant_flash_attn_direct_p_softmax}{\textbf{[Code]}}
+\begin{itemize}
+\item Alleviated Vector and Fixpipe bottlenecks through Direct-P attention-weight encoding, bypassing explicit exponentiation and quantization.
+\item Decoupled Cube and Vector computation to reduce data transfers, and refined pipeline scheduling to reduce bubbles and improve NPU utilization.
+\end{itemize}
 \end{rSection}
 
 \begin{rSection}{Internship Experience}

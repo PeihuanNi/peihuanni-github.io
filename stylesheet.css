@@ -1,34 +1,49 @@
-/* Load Linux Libertine from the site so it is available on every device. */
+/* Serve Libertinus Serif locally with its actual regular, semibold and bold faces. */
+
 @font-face {
-  font-family: 'Linux Libertine Web';
-  src: url('fonts/LinLibertine-R.otf') format('opentype');
+  font-family: 'Libertinus Serif';
+  src: url('fonts/LibertinusSerif-Regular.otf') format('opentype');
   font-style: normal;
   font-weight: 400;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Linux Libertine Web';
-  src: url('fonts/LinLibertine-RB.otf') format('opentype');
+  font-family: 'Libertinus Serif';
+  src: url('fonts/LibertinusSerif-Bold.otf') format('opentype');
   font-style: normal;
   font-weight: 700;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Linux Libertine Web';
-  src: url('fonts/LinLibertine-RI.otf') format('opentype');
+  font-family: 'Libertinus Serif';
+  src: url('fonts/LibertinusSerif-Italic.otf') format('opentype');
   font-style: italic;
   font-weight: 400;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Linux Libertine Web';
-  src: url('fonts/LinLibertine-RBI.otf') format('opentype');
+  font-family: 'Libertinus Serif';
+  src: url('fonts/LibertinusSerif-BoldItalic.otf') format('opentype');
   font-style: italic;
   font-weight: 700;
   font-display: swap;
+}
+
+@font-face {
+  font-family: 'Libertinus Serif';
+  src: url('fonts/LibertinusSerif-Semibold.otf') format('opentype');
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+/* Keep text sizing consistent across sections on mobile browsers. */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 a {
@@ -42,32 +57,49 @@ a:hover {
   text-decoration: none;
 }
 
-body,
+/* Use serif typography throughout the page. */
+body {
+  font-family: 'Libertinus Serif', 'Noto Serif CJK SC', 'Source Han Serif SC', 'Songti SC', 'STSong', serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
 td,
 th,
 tr,
 p,
-a {
-  font-family: 'Linux Libertine Web', 'Linux Libertine', 'Linux Libertine O', 'Linux Libertine G', 'Noto Serif CJK SC', 'Source Han Serif SC', 'Songti SC', 'STSong', serif;
-  font-size: 16px;
+a,
+strong {
+  font-family: inherit;
+  font-size: inherit;
 }
 
 strong {
-  font-family: 'Linux Libertine Web', 'Linux Libertine', 'Linux Libertine O', 'Linux Libertine G', 'Noto Serif CJK SC', 'Source Han Serif SC', 'Songti SC', 'STSong', serif;
-  font-size: 16px;
+  font-weight: 700;
 }
 
 h2 {
   margin: 0;
-  font-weight: normal;
-  font-family: 'Linux Libertine Web', 'Linux Libertine', 'Linux Libertine O', 'Linux Libertine G', 'Noto Serif CJK SC', 'Source Han Serif SC', 'Songti SC', 'STSong', serif;
-  font-size: 22px;
+  line-height: 1.25;
+  font-weight: 700;
+  font-family: 'Libertinus Serif', 'Noto Serif CJK SC', 'Source Han Serif SC', 'Songti SC', 'STSong', serif;
+  font-size: 24px;
 }
 
 .papertitle {
-  font-family: 'Linux Libertine Web', 'Linux Libertine', 'Linux Libertine O', 'Linux Libertine G', 'Noto Serif CJK SC', 'Source Han Serif SC', 'Songti SC', 'STSong', serif;
-  font-size: 16px;
+  font-family: 'Libertinus Serif', 'Noto Serif CJK SC', 'Source Han Serif SC', 'Songti SC', 'STSong', serif;
+  font-size: 18px;
   font-weight: 700;
+}
+
+.institution-title,
+.venue {
+  font-family: 'Libertinus Serif', 'Noto Serif CJK SC', 'Source Han Serif SC', 'Songti SC', 'STSong', serif;
+}
+
+.venue {
+  font-weight: 600;
 }
 
 td em {
@@ -75,17 +107,18 @@ td em {
 }
 
 .name {
+  font-weight: 700;
   padding-top: 20px;
   margin: 0;
   text-align: center;
-  font-family: 'Linux Libertine Web', 'Linux Libertine', 'Linux Libertine O', 'Linux Libertine G', 'Noto Serif CJK SC', 'Source Han Serif SC', 'Songti SC', 'STSong', serif;
-  font-size: 32px;
+  font-family: 'Libertinus Serif', 'Noto Serif CJK SC', 'Source Han Serif SC', 'Songti SC', 'STSong', serif;
+  font-size: 36px;
 }
 
 .name-zh {
   display: block;
   margin-top: 6px;
-  font-size: 22px;
+  font-size: 24px;
   line-height: 1.4;
 }
 

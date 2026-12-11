@@ -1,7 +1,7 @@
 % !TeX program = xelatex
 \documentclass{resume}
 \usepackage[left=0.42in,top=0.30in,right=0.42in,bottom=0.30in]{geometry}
-\usepackage{ctex}
+\usepackage[fontset=none]{ctex}
 \setmainfont{LinLibertine_R.otf}[BoldFont=LinLibertine_RB.otf,ItalicFont=LinLibertine_RI.otf,BoldItalicFont=LinLibertine_RBI.otf]
 \setCJKmainfont{Songti SC}
 \usepackage{enumitem}
@@ -14,6 +14,7 @@
 \name{倪培洹}
 \address{中国科学院自动化研究所，北京}
 \address{+86 158 0375 7631 \quad \href{mailto:nipeihuan24@mails.ucas.ac.cn}{nipeihuan24@mails.ucas.ac.cn} \quad \href{https://peihuanni.github.io}{peihuanni.github.io}}
+\setlength{\parskip}{2pt}
 \begin{document}
 \fontsize{9}{9.8}\selectfont
 \begin{rSection}{研究方向}
@@ -43,6 +44,10 @@ Tielong Liu, et al. \textbf{FLUTE: A LUT-Based Floating-Point Engine for Efficie
 Junwen Si, et al. \textbf{DOMI: A Dataflow Optimization Framework for Efficient Mamba Inference on FPGAs.} Submitted to \textbf{TCAD}. (CCF-A)\\
 Zeyu Zhu, et al. \textbf{DALI: A Workload-Aware Offloading Framework for Efficient MoE Inference on Local PCs.} Submitted to \textbf{ATC 2026}. (CCF-A)
 \end{publicationentry}
+\end{rSection}
+\begin{rSection}{开源贡献}
+\textbf{quant\_flash\_attn：Ascend 950PR/DT NPU上的MXFP4 FlashAttention} \href{https://gitcode.com/cann/ops-transformer/tree/master/experimental/attention/quant_flash_attn_direct_p_softmax}{\textbf{[代码]}}\\
+已开源至华为CANN官方\textbf{ops-transformer}算子库（实验算子）；通过Direct-P编码、Cube--Vector解耦与流水线优化，缓解Vector/Fixpipe瓶颈。
 \end{rSection}
 \begin{rSection}{实习经历}
 \textbf{华为 ICT BG}，Ascend NPU 低比特 FlashAttention 软硬协同推理优化 \hfill 2026.07--2027.07\\

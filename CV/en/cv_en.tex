@@ -18,7 +18,7 @@
 \name{Peihuan Ni}
 \address{Institute of Automation, Chinese Academy of Sciences}
 \address{95 Zhongguancun East Road, Haidian District, Beijing, China}
-\address{+86 158 0375 7631 \\ \href{mailto:nipeihuan24@mails.ucas.ac.cn}{nipeihuan24@mails.ucas.ac.cn} \\ \href{https://peihuanni.github.io}{peihuanni.github.io}}
+\address{+86 158 0375 7631 \\ \href{mailto:nipeihuan2024@ia.ac.cn}{nipeihuan2024@ia.ac.cn} \\ \href{https://peihuanni.github.io}{peihuanni.github.io}}
 \setlength{\parskip}{3pt}
 \renewcommand{\sectionskip}{\vspace{6pt}}
 \renewcommand{\sectionlineskip}{\vspace{5pt}}
@@ -34,23 +34,23 @@ AI infrastructure and distributed systems for large-model training and inference
 % \end{rSection}
 
 \begin{rSection}{Education}
-\textbf{University of Chinese Academy of Sciences} \hfill Sep. 2024 -- Jun. 2027 (expected)\\
-Master's student in Artificial Intelligence, School of Artificial Intelligence\\
-Institute of Automation, Chinese Academy of Sciences; Efficient Intelligent Computing and Learning Lab (CLab)\\
-Advisors: Jian Cheng and Gang Li \hfill GPA: 3.81
+\textbf{University of Chinese Academy of Sciences} \hfill Sep. 2024 -- Present\\
+Master's student in Artificial Intelligence\hfill GPA: 3.81\\
+School of Artificial Intelligence, Institute of Automation, CAS \hfill Advisors: Jian Cheng, Gang Li\\
+
 
 \textbf{Jilin University} \hfill Sep. 2020 -- Jun. 2024\\
-Bachelor's degree in Microelectronics Science and Engineering\\
+Bachelor's degree in Microelectronics Science and Engineering\hfill CET-4: 603; CET-6: 553\\
 College of Electronic Science and Engineering \hfill Advisor: Kaige Yan\\
-College English Test: CET-4: 603; CET-6: 553
+
 \end{rSection}
 
-\begin{rSection}{Research Experience}
+\begin{rSection}{Publications}
 \textbf{First-Author Publications}
 \begin{publicationentry}
 \textbf{Peihuan Ni*}, Zeyu Zhu*, Yuming Wan*, Zitao Mo, Gang Li, Pengcheng Xie, Fei Yi and Jian Cheng.
 \textbf{HaloAttention: Heterogeneity-Aware Low-Bit FlashAttention Optimization on Ascend NPUs.}
-Submitted to \textbf{ISCA 2027}, Under-review. (CCF-A)
+Submitted to \textbf{ISCA 2027}, Under-review.
 \begin{itemize}
 \item Identified that under low-bit computation, the significant disparity between matrix and non-matrix compute throughput causes non-matrix operations to become the primary bottleneck.
 \item Revealed the fundamental conflict between the coupled matrix and non-matrix computations in FlashAttention and the heterogeneous architecture of Ascend NPUs.
@@ -60,7 +60,7 @@ Submitted to \textbf{ISCA 2027}, Under-review. (CCF-A)
 \begin{publicationentry}
 \textbf{Peihuan Ni}, Zitao Mo, Tielong Liu, Hongli Wen, Zeyu Zhu, Minnan Pei, Junwen Si, Weifan Guan, Peisong Wang, Qinghao Hu, Gang Li and Jian Cheng.
 \textbf{APEX: Integer-only Non-linear Function Approximation for Efficient Cross-Modal Inference.}
-In \textbf{DATE 2026}. (CCF-B)
+In \textbf{DATE 2026}.
 \begin{itemize}
 \item Identified substantial differences in quantized data distributions across model modalities, leading to varying sensitivity to nonlinear approximation errors; retaining high precision uniformly incurs excessive computational bit widths and hardware costs.
 \item Proposed a unified integer-only architecture that merges the computation graphs of common nonlinear operators and uses bit-level pruning to reduce bit widths while preserving model accuracy.
@@ -71,7 +71,7 @@ In \textbf{DATE 2026}. (CCF-B)
 \begin{publicationentry}
 \textbf{Peihuan Ni*}, Zeyu Zhu*, Weifan Guan, Gang Li, Zitao Mo, Tielong Liu, Junwen Si, Qinghao Hu, Peisong Wang and Jian Cheng.
 \textbf{ACE-VLA: Action-Centric Evaluation for Token Pruning in Vision-Language-Action Models.}
-In \textbf{CoRL 2026}. (Top Conference on Robot Learning)
+In \textbf{CoRL 2026}.
 \begin{itemize}
 \item Identified that existing VLA pruning methods largely adopt text--vision attention metrics from VLMs, underusing task-phase and motion semantics encoded in action outputs.
 \item Proposed an action-centric gradient-based importance metric and a motion-trajectory-based dynamic token pool to reduce importance evaluation overhead.
@@ -87,23 +87,23 @@ In \textbf{CoRL 2026}. (Top Conference on Robot Learning)
 \begin{publicationentry}
 Zeyu Zhu, Gang Li, Minnan Pei, Zitao Mo, \textbf{Peihuan Ni}, Peisong Wang, Tielong Liu and Jian Cheng.
 \textbf{KL-MoE: A Hierarchical MoE Pruning Framework Exploiting KL Divergence.}
-In \textbf{DAC 2026}. (CCF-A)
+In \textbf{DAC 2026}.
 \end{publicationentry}
 \begin{publicationentry}
 Tielong Liu, Zeyu Zhu, Gang Li, Zitao Mo, Chen Bai, Junwen Si, \textbf{Peihuan Ni}, Minnan Pei, Peisong Wang, Zhuoran Song, Xiaoyao Liang and Jian Cheng.
 \textbf{FLUTE: A LUT-Based Floating-Point Engine for Efficient LLM Acceleration Exploiting Core-Tail Hierarchical Alignment.}
-In \textbf{MICRO 2026}. (CCF-A)
+In \textbf{MICRO 2026}.
 \end{publicationentry}
 \begin{publicationentry}
 Junwen Si, Gang Li, Tielong Liu, \textbf{Peihuan Ni}, Minnan Pei, Zeyu Zhu, Zitao Mo, Peisong Wang, Zhongfeng Wang and Jian Cheng.
 \textbf{DOMI: A Dataflow Optimization Framework for Efficient Mamba Inference on FPGAs.}
-Submitted to \textbf{TCAD}. (CCF-A)
+Submitted to \textbf{TCAD}.
 \end{publicationentry}
 \end{rSection}
 
 \begin{rSection}{Open-source Contributions}
-\textbf{quant\_flash\_attn: MXFP4 FlashAttention on Ascend 950PR/DT NPUs}\\
-Contributed to Huawei CANN's official \textbf{ops-transformer} operator library (\emph{experimental/attention}). \href{https://gitcode.com/cann/ops-transformer/tree/master/experimental/attention/quant_flash_attn_direct_p_softmax}{\textbf{[Code]}}
+\textbf{Quant\_Flash\_Attn: MXFP4 FlashAttention on Ascend 950PR/DT NPUs}\\
+Contributed to Huawei CANN's official ops-transformer operator library.
 \begin{itemize}
 \item Alleviated Vector and Fixpipe bottlenecks through Direct-P attention-weight encoding, bypassing explicit exponentiation and quantization.
 \item Decoupled Cube and Vector computation to reduce data transfers, and refined pipeline scheduling to reduce bubbles and improve NPU utilization.
@@ -111,8 +111,8 @@ Contributed to Huawei CANN's official \textbf{ops-transformer} operator library 
 \end{rSection}
 
 \begin{rSection}{Internship Experience}
-\textbf{Huawei, ICT BG} \hfill Jul. 2026 -- Jul. 2027\\
-\textit{Hardware--Software Co-Design for Low-Bit FlashAttention Inference on Ascend NPUs}
+\textbf{Huawei, ICT BG} \hfill Jul. 2026 -- Present\\
+Hardware--Software Co-Design for Low-Bit FlashAttention Inference on Ascend NPUs
 \begin{itemize}
 \item Optimize low-bit FlashAttention inference on Ascend NPUs through hardware--software co-design under asymmetric scaling of matrix and non-matrix compute throughput.
 \end{itemize}

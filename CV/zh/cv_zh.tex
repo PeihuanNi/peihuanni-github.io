@@ -57,8 +57,8 @@
 
 \address{
 +86 158 0375 7631 \\
-\href{mailto:nipeihuan24@mails.ucas.ac.cn}
-{nipeihuan24@mails.ucas.ac.cn} \\
+\href{mailto:nipeihuan2024@ia.ac.cn}
+{nipeihuan2024@ia.ac.cn} \\
 \href{https://peihuanni.github.io}
 {peihuanni.github.io}
 }
@@ -67,7 +67,7 @@
 \begin{document}
 
 \begin{rSection}{研究方向}
-面向大模型训练与推理的人工智能基础设施和分布式系统；大语言模型与视觉--语言--动作模型的高效推理架构；硬件加速器与具身人工智能。
+面向大模型推理的人工智能基础设施和分布式系统；大语言模型与视觉--语言--动作模型的高效推理架构；硬件加速器。
 \end{rSection}
 
 % \begin{rSection}{博士申请意向}
@@ -80,29 +80,33 @@
 
 \begin{rSection}{教育经历}
 
+\textbf{中国科学院大学，硕士研究生}
+\hfill
+2024年9月 -- 现在
+
+专业：人工智能
+\hfill
+GPA：3.81
+
+人工智能学院，中国科学院自动化研究所
+\hfill
+导师：程健、李钢
+
+
+
 \textbf{吉林大学，学士}
 \hfill
 2020年9月 -- 2024年6月
 
-电子科学与工程学院，微电子科学与工程
+专业：微电子科学与工程
 \hfill
 导师：阎凯歌
 
+电子科学与工程学院
+\hfill
 CET-4：603，CET-6：553
 
 \vspace{3pt}
-
-\textbf{中国科学院大学，硕士研究生}
-\hfill
-2024年9月 -- 2027年6月
-
-人工智能学院，人工智能
-\hfill
-导师：程健、李钢
-
-中国科学院自动化研究所，智能计算与学习实验室（CLab）
-
-GPA：3.81
 
 % \vspace{3pt}
 
@@ -125,10 +129,9 @@ GPA：3.81
 \textbf{第一作者论文}
 
 \begin{publicationentry}
-\textbf{Peihuan Ni}, Zeyu Zhu, Yuming Wan, Zitao Mo, Gang Li, Pengcheng Xie, Fei Yi, Jian Cheng.
+\textbf{Peihuan Ni*}, Zeyu Zhu*, Yuming Wan*, Zitao Mo, Gang Li, Pengcheng Xie, Fei Yi, Jian Cheng.
 \textbf{HaloAttention: Heterogeneity-Aware Low-Bit FlashAttention Optimization on Ascend NPUs.}
 Submitted to \textbf{ISCA 2027}, Under-review.
-\textbf{(CCF-A，计算机体系结构顶级会议)}
 
 \begin{itemize}
     \item 矩阵算力和非矩阵算力在低比特计算下差异明显，导致非矩阵计算成为瓶颈。
@@ -144,7 +147,6 @@ Gang Li and Jian Cheng.
 \textbf{APEX: Integer-only Non-linear Function Approximation for Efficient
 Cross-Modal Inference.}
 In \textbf{DATE 2026}.
-\textbf{(CCF-B，计算机体系结构顶级会议)}
 
 \begin{itemize}
     \item 发现不同模态模型在量化后的数据分布存在显著差异，使其对非线性函数近似误差表现出不同敏感性，而统一保留高精度会导致计算位宽和硬件开销过高。
@@ -160,7 +162,6 @@ Junwen Si, Qinghao Hu, Peisong Wang and Jian Cheng.
 \textbf{ACE-VLA: Action-Centric Evaluation for Token Pruning in
 Vision-Language-Action Models.}
 In \textbf{CoRL 2026}.
-\textbf{(智源A类会议，具身智能顶级会议)}
 
 \begin{itemize}
     \item 指出现有VLA剪枝方法主要沿用VLM中的文本--视觉注意力评价方式，未充分利用动作输出中包含的任务阶段和运动语义信息。
@@ -180,7 +181,6 @@ Zeyu Zhu, Gang Li, Minnan Pei, Zitao Mo, \textbf{Peihuan Ni},
 Peisong Wang, Tielong Liu and Jian Cheng.
 \textbf{KL-MoE: A Hierarchical MoE Pruning Framework Exploiting KL Divergence.}
 In \textbf{DAC 2026}.
-\textbf{(CCF-A，并行与分布计算顶级会议)}
 \end{publicationentry}
 
 \begin{publicationentry}
@@ -190,7 +190,6 @@ Xiaoyao Liang and Jian Cheng.
 \textbf{FLUTE: A LUT-Based Floating-Point Engine for Efficient LLM
 Acceleration Exploiting Core-Tail Hierarchical Alignment.}
 In \textbf{MICRO 2026}.
-\textbf{(CCF-A，计算机体系结构顶级会议)}
 \end{publicationentry}
 
 \begin{publicationentry}
@@ -200,14 +199,13 @@ Zhongfeng Wang and Jian Cheng.
 \textbf{DOMI: A Dataflow Optimization Framework for Efficient Mamba
 Inference on FPGAs.}
 Submitted to \textbf{TCAD}.
-\textbf{(CCF-A，计算机体系结构顶级期刊)}
 \end{publicationentry}
 
 \end{rSection}
 
 \begin{rSection}{开源贡献}
-\textbf{quant\_flash\_attn：Ascend 950PR/DT NPU上的MXFP4 FlashAttention}\\
-已开源至华为CANN官方\textbf{ops-transformer}算子库（\emph{experimental/attention}）。\href{https://gitcode.com/cann/ops-transformer/tree/master/experimental/attention/quant_flash_attn_direct_p_softmax}{\textbf{[代码]}}
+\textbf{Quant\_Flash\_Attn：Ascend 950PR/DT NPU上的MXFP4 FlashAttention}\\
+已开源至华为CANN官方 ops-transformer 算子库。
 \begin{itemize}
     \item 针对Vector与Fixpipe瓶颈，采用注意力权重直接编码（Direct-P），跳过显式的指数计算与量化步骤。
     \item 解耦Cube与Vector计算以减少异构单元间的数据传输，并优化流水线排布以减少bubble，提高NPU算力利用率。
@@ -224,7 +222,7 @@ Submitted to \textbf{TCAD}.
 \hfill
 \textbf{Ascend NPU低比特FlashAttention软硬协同推理优化}
 \hfill
-\textbf{2026年7月 -- 2027年7月}
+\textbf{2026年7月 -- 现在}
 
 \begin{itemize}
     \item 面向矩阵与非矩阵算力不对称扩张，针对低比特FlashAttention开展Ascend NPU上的软硬协同推理优化。

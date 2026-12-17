@@ -13,28 +13,34 @@
 \renewcommand{\sectionlineskip}{\vspace{2pt}}
 \name{倪培洹}
 \address{中国科学院自动化研究所，北京}
-\address{+86 158 0375 7631 \quad \href{mailto:nipeihuan24@mails.ucas.ac.cn}{nipeihuan24@mails.ucas.ac.cn} \quad \href{https://peihuanni.github.io}{peihuanni.github.io}}
+\address{+86 158 0375 7631 \quad \href{mailto:nipeihuan2024@ia.ac.cn}{nipeihuan2024@ia.ac.cn} \quad \href{https://peihuanni.github.io}{peihuanni.github.io}}
 \setlength{\parskip}{2pt}
 \begin{document}
 \fontsize{9}{9.8}\selectfont
 \begin{rSection}{研究方向}
-大模型训练与推理系统、人工智能基础设施、机器学习系统、硬件加速器与具身智能。
+AI Infra、硬件加速器、具身智能。
 \end{rSection}
 \begin{rSection}{教育经历}
-\textbf{中国科学院大学，人工智能硕士研究生}（中国科学院自动化研究所 CLab）\hfill 2024.09--2027.06（预计）\\
+\textbf{中国科学院大学，人工智能硕士}\hfill 2024.09--现在\\
 导师：程健、李钢；GPA：3.81
 
 \textbf{吉林大学，微电子科学与工程学士} \hfill 2020.09--2024.06\\
 导师：阎凯歌；CET-4：603，CET-6：553
 \end{rSection}
-\begin{rSection}{科研经历}
+\begin{rSection}{发表论文}
 \textbf{一作论文}
 \begin{publicationentry}
-\textbf{Peihuan Ni}, et al. \textbf{APEX: Integer-only Non-linear Function Approximation for Efficient Cross-Modal Inference.} In \textbf{DATE 2026}. \textbf{(CCF-B)}\\
+\textbf{Peihuan Ni}, et al.
+\textbf{HaloAttention: Heterogeneity-Aware Low-Bit FlashAttention Optimization on Ascend NPUs.}
+Submitted to \textbf{ISCA 2027}, Under-review. \\
+针对Ascend 950异构NPU在低比特下带来的注意力计算加速有限的问题，通过解耦FlashAttention算法、量化P矩阵的直接生成和高效的流水排布实现了更高的低比特注意力计算加速。
+\end{publicationentry}
+\begin{publicationentry}
+\textbf{Peihuan Ni}, et al. \textbf{APEX: Integer-only Non-linear Function Approximation for Efficient Cross-Modal Inference.} In \textbf{DATE 2026}.\\
 提出统一的纯整数非线性近似架构与比特级剪枝，在语言、视觉和多模态模型上实现精度保持，并降低硬件面积与功耗。
 \end{publicationentry}
 \begin{publicationentry}
-\textbf{Peihuan Ni}, et al. \textbf{ACE-VLA: Action-Centric Evaluation for Token Pruning in Vision-Language-Action Models.} In \textbf{CoRL 2026}. \textbf{(机器人学习顶会)}\\
+\textbf{Peihuan Ni}, et al. \textbf{ACE-VLA: Action-Centric Evaluation for Token Pruning in Vision-Language-Action Models.} In \textbf{CoRL 2026}.\\
 提出以动作输出和运动轨迹为中心的VLA动态Token剪枝方法，在真实机器人实验中提升任务成功率与推理速度。
 \end{publicationentry}
 \textbf{合作论文}
@@ -42,15 +48,14 @@
 Zeyu Zhu, et al. \textbf{KL-MoE: A Hierarchical MoE Pruning Framework Exploiting KL Divergence.} In \textbf{DAC 2026}. (CCF-A)\\
 Tielong Liu, et al. \textbf{FLUTE: A LUT-Based Floating-Point Engine for Efficient LLM Acceleration.} In \textbf{MICRO 2026}. (CCF-A)\\
 Junwen Si, et al. \textbf{DOMI: A Dataflow Optimization Framework for Efficient Mamba Inference on FPGAs.} Submitted to \textbf{TCAD}. (CCF-A)\\
-Zeyu Zhu, et al. \textbf{DALI: A Workload-Aware Offloading Framework for Efficient MoE Inference on Local PCs.} Submitted to \textbf{ATC 2026}. (CCF-A)
 \end{publicationentry}
 \end{rSection}
 \begin{rSection}{开源贡献}
-\textbf{quant\_flash\_attn：Ascend 950PR/DT NPU上的MXFP4 FlashAttention} \href{https://gitcode.com/cann/ops-transformer/tree/master/experimental/attention/quant_flash_attn_direct_p_softmax}{\textbf{[代码]}}\\
-已开源至华为CANN官方\textbf{ops-transformer}算子库（实验算子）；通过Direct-P编码、Cube--Vector解耦与流水线优化，缓解Vector/Fixpipe瓶颈。
+\textbf{Quant\_Flash\_Attn：Ascend 950PR/DT NPU上的MXFP4 FlashAttention}\\
+已开源至华为CANN官方 ops-transformer 算子库；通过Direct-P编码、Cube--Vector解耦与流水线优化，缓解Vector/Fixpipe瓶颈。
 \end{rSection}
 \begin{rSection}{实习经历}
-\textbf{华为 ICT BG}，Ascend NPU 低比特 FlashAttention 软硬协同推理优化 \hfill 2026.07--2027.07\\
+\textbf{华为 ICT BG}，Ascend NPU 低比特 FlashAttention 软硬协同推理优化 \hfill 2026.07--现在\\
 面向矩阵与非矩阵算力不对称扩张，开展低比特 FlashAttention 的软硬协同推理优化。
 \end{rSection}
 \begin{rSection}{项目经历}

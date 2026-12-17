@@ -13,43 +13,49 @@
 \makeatother
 \name{Peihuan Ni}
 \address{Institute of Automation, Chinese Academy of Sciences, Beijing, China}
-\address{+86 158 0375 7631 \quad \href{mailto:nipeihuan24@mails.ucas.ac.cn}{nipeihuan24@mails.ucas.ac.cn} \quad \href{https://peihuanni.github.io}{peihuanni.github.io}}
+\address{+86 158 0375 7631 \quad \href{mailto:nipeihuan2024@ia.ac.cn}{nipeihuan2024@ia.ac.cn} \quad \href{https://peihuanni.github.io}{peihuanni.github.io}}
 \begin{document}
 \fontsize{9}{10}\selectfont
 \begin{rSection}{Research Interests}
-Large-model training and inference systems, AI infrastructure, ML systems, hardware accelerators, and embodied AI.
+ AI Infra, Hardware Accelerators and Embodied AI.
 \end{rSection}
 \begin{rSection}{Education}
-\textbf{University of Chinese Academy of Sciences}, M.S. in Artificial Intelligence (Institute of Automation, CLab) \hfill Sep. 2024--Jun. 2027 (expected)\\
+\textbf{University of Chinese Academy of Sciences}, M.S. in Artificial Intelligence \hfill Sep. 2024--Present\\
 Advisors: Jian Cheng and Gang Li; GPA: 3.81
 
 \textbf{Jilin University}, B.E. in Microelectronics Science and Engineering \hfill Sep. 2020--Jun. 2024\\
 Advisor: Kaige Yan; CET-4: 603, CET-6: 553
 \end{rSection}
-\begin{rSection}{Research Experience}
+\begin{rSection}{Publications}
 \textbf{First-Author Publications}
 \begin{publicationentry}
-\textbf{Peihuan Ni}, et al. \textbf{APEX: Integer-only Non-linear Function Approximation for Efficient Cross-Modal Inference.} In \textbf{DATE 2026}. \textbf{(CCF-B)}\\
+\textbf{Peihuan Ni}, et al.
+\textbf{HaloAttention: Heterogeneity-Aware Low-Bit FlashAttention Optimization on Ascend NPUs.}
+Submitted to \textbf{ISCA 2027}, Under-review. \\
+Proposed a decoupled FlashAttention algorithm with direct-P quantization and efficient pipeline scheduling to address the issue that decoupled NPUs' attention computation cannot benefit from lower operand bits.
+\end{publicationentry}
+\begin{publicationentry}
+\textbf{Peihuan Ni}, et al. \textbf{APEX: Integer-only Non-linear Function Approximation for Efficient Cross-Modal Inference.} In \textbf{DATE 2026}.\\
 Proposed a unified integer-only nonlinear approximation architecture with bit-level pruning, preserving model accuracy while reducing hardware area and power.
 \end{publicationentry}
 \begin{publicationentry}
-\textbf{Peihuan Ni}, et al. \textbf{ACE-VLA: Action-Centric Evaluation for Token Pruning in Vision-Language-Action Models.} In \textbf{CoRL 2026}. \textbf{(Top Conference on Robot Learning)}\\
-Proposed action- and trajectory-aware dynamic token pruning for VLA models, improving task success and inference speed in real-robot experiments.
+\textbf{Peihuan Ni}, et al. \textbf{ACE-VLA: Action-Centric Evaluation for Token Pruning in Vision-Language-Action Models.} In \textbf{CoRL 2026}.\\
+Proposed action-centric evaluation framework with dynamic token pruning for VLA models to achieve higher  VLA inference speed.
 \end{publicationentry}
 \textbf{Co-Authored Publications}
 \begin{publicationentry}
-Zeyu Zhu, et al. \textbf{KL-MoE: A Hierarchical MoE Pruning Framework Exploiting KL Divergence.} In \textbf{DAC 2026}. (CCF-A)\\
-Tielong Liu, et al. \textbf{FLUTE: A LUT-Based Floating-Point Engine for Efficient LLM Acceleration.} In \textbf{MICRO 2026}. (CCF-A)\\
-Junwen Si, et al. \textbf{DOMI: A Dataflow Optimization Framework for Efficient Mamba Inference on FPGAs.} Submitted to \textbf{TCAD}. (CCF-A)\\
-Zeyu Zhu, et al. \textbf{DALI: A Workload-Aware Offloading Framework for Efficient MoE Inference on Local PCs.} Submitted to \textbf{ATC 2026}. (CCF-A)
+Zeyu Zhu, et al. \textbf{KL-MoE: A Hierarchical MoE Pruning Framework Exploiting KL Divergence.} In \textbf{DAC 2026}. \\
+Tielong Liu, et al. \textbf{FLUTE: A LUT-Based Floating-Point Engine for Efficient LLM Acceleration.} In \textbf{MICRO 2026}. \\
+Junwen Si, et al. \textbf{DOMI: A Dataflow Optimization Framework for Efficient Mamba Inference on FPGAs.} Submitted to \textbf{TCAD}. \\
+Zeyu Zhu, et al. \textbf{DALI: A Workload-Aware Offloading Framework for Efficient MoE Inference on Local PCs.} Submitted to \textbf{ATC 2026}.
 \end{publicationentry}
 \end{rSection}
 \begin{rSection}{Open-source Contributions}
-\textbf{quant\_flash\_attn: MXFP4 FlashAttention on Ascend 950PR/DT NPUs} \href{https://gitcode.com/cann/ops-transformer/tree/master/experimental/attention/quant_flash_attn_direct_p_softmax}{\textbf{[Code]}}\\
-Contributed to Huawei CANN's official \textbf{ops-transformer} library (experimental operators); alleviated Vector/Fixpipe bottlenecks through Direct-P encoding, Cube--Vector decoupling, and pipeline scheduling.
+\textbf{Quant\_Flash\_Attn: MXFP4 FlashAttention on Ascend 950PR/DT NPUs} \\
+Contributed to Huawei CANN's official ops-transformer library; alleviated Vector/Fixpipe bottlenecks through Direct-P encoding, Cube--Vector decoupling, and pipeline scheduling.
 \end{rSection}
 \begin{rSection}{Internship Experience}
-\textbf{Huawei ICT BG}, Hardware--Software Co-Design for Low-Bit FlashAttention Inference on Ascend NPUs \hfill Jul. 2026--Jul. 2027\\
+\textbf{Huawei ICT BG}, Hardware--Software Co-Design for Low-Bit FlashAttention Inference on Ascend NPUs \hfill Jul. 2026--Present\\
 Optimized low-bit FlashAttention inference through hardware--software co-design under asymmetric scaling of matrix and non-matrix compute throughput.
 \end{rSection}
 \begin{rSection}{Projects}
